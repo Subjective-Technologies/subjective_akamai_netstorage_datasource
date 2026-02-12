@@ -1,4 +1,5 @@
 {
+  "description": "Connector scaffold for Akamai NetStorage intended to ingest files into BrainBoost. Current fetch behavior is a placeholder pending full implementation.",
   "domainCategory": "Cloud & DevOps",
   "subjectiveTechnologyElement": "DataSources",
   "publisher": "BrainBoost Ltd.",
@@ -9,7 +10,7 @@
     {
       "type": "splitList",
       "title": "Akamai Netstorage",
-      "text": "A Subjective data source for Akamai Netstorage. This data source is currently a skeleton (fetch returns no items).",
+      "text": "Connector scaffold for Akamai NetStorage intended to ingest files into BrainBoost. Current fetch behavior is a placeholder pending full implementation.",
       "image": {
         "src": "/subjective_akamai_netstorage_datasource/icon.svg",
         "alt": "Akamai Netstorage icon"
